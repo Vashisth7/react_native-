@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "DSA Learn",
+    "slug": "dsa-learn-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0B0F14"
+    },
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {},
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
